@@ -139,6 +139,8 @@ main > section {
   position: sticky;
   top:0px;
   z-index: 10;
+  display: flex;
+  justify-content: space-between;
 }
 
 /* ==========================================================
@@ -149,7 +151,10 @@ main > section {
 
 
 /* F2: Nav links */
-
+.main-nav{
+  display: flex;
+  gap: 24px;
+}
 
 /* F3: Card row */
 
